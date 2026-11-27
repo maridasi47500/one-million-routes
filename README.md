@@ -1,5 +1,8 @@
 # README
-
+- tu dois trouver des gens pour faiire le sport iu le projet zvrc toi
+- il doivent prendre la meme route pour etre deroutes
+- mais ils peuvent utiliser leur "atout" de coeur pour tout detourner
+- 
 ![alt text](music1.png)
 ![alt text](music2.png)
 ![alt text](music3.png)
